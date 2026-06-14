@@ -36,7 +36,7 @@ Artificial Intelligence & Data Science undergraduate at Priyadarshini College of
 
 ## Connect
 
-- GitHub: https://github.com/YOUR_USERNAME
+- LinkedIn : https://www.linkedin.com/in/shruti-ramesh-mendhe8/
 
 ---
 
